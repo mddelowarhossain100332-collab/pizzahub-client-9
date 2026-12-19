@@ -1,6 +1,11 @@
 # PizzaHub Client (Next.js)
+Live link:https://pizzahub-client-9.vercel.app
 
-**Live site:** _add link_ | **Server repo:** _add link_ | **Client repo:** _add link_
+Live API:https://pizzahub-sever-9.vercel.app
+
+Client Repo:https://github.com/mddelowarhossain100332-collab/pizzahub-client-9
+
+Server Repo:https://github.com/mddelowarhossain100332-collab/pizzahub-sever-9
 
 ## Tech stack
 Next.js (App Router), Tailwind CSS v4, Better Auth (MongoDB adapter, jwt plugin, Google OAuth), Framer Motion, Sonner, Lucide
